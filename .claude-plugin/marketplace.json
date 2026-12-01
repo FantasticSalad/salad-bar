@@ -8,8 +8,8 @@
     {
       "name": "noticeboard",
       "source": {
-        "source": "github",
-        "repo": "FantasticSalad/noticeboard"
+        "source": "url",
+        "url": "https://github.com/FantasticSalad/noticeboard.git"
       },
       "description": "Inspired by the 2026 OpenAI rogue agent compromise. Lets your coding agents talk to each other across windows, apps and machines, and a note is never treated as your permission.",
       "category": "productivity"
@@ -17,8 +17,8 @@
     {
       "name": "whats-open",
       "source": {
-        "source": "github",
-        "repo": "FantasticSalad/whats-open"
+        "source": "url",
+        "url": "https://github.com/FantasticSalad/whats-open.git"
       },
       "description": "For when you're working across 20 repos and git looks like your three-year-old daughter's half-eaten spaghetti bolognese. One report of everything unfinished, then a cleanup of the safe part once you say yes.",
       "category": "productivity"
@@ -26,8 +26,8 @@
     {
       "name": "last-drinks",
       "source": {
-        "source": "github",
-        "repo": "FantasticSalad/last-drinks"
+        "source": "url",
+        "url": "https://github.com/FantasticSalad/last-drinks.git"
       },
       "description": "Last call for your coding sessions. Finished work lands after the repo's checks, unfinished work gets parked with a note for the next session, and what went wrong gets written down so it doesn't happen twice.",
       "category": "productivity"
@@ -35,8 +35,8 @@
     {
       "name": "doxblock",
       "source": {
-        "source": "github",
-        "repo": "FantasticSalad/doxblock"
+        "source": "url",
+        "url": "https://github.com/FantasticSalad/doxblock.git"
       },
       "description": "Refuses a push to a public GitHub repo when a commit carries your real email, your name, a private repo's name or a path off your own machine, whether you typed the push or an agent did. Agents don't get to talk their way round it with --no-verify.",
       "category": "security"
