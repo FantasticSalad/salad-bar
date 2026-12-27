@@ -1,5 +1,14 @@
 # Salad Bar
 
+<p align="center">
+  <a href="#install-and-try-it">
+    <picture>
+      <source media="(max-width: 600px)" srcset="docs/visuals/market-small.png">
+      <img src="docs/visuals/market.png" alt="Salad Bar. What’ll you have? Four Claude Code plugins for working across sessions and repos. Each works on its own. Two knights share a salad by the lowered drawbridge. The duck is still there. Browse the plugins.">
+    </picture>
+  </a>
+</p>
+
 A few small Claude Code plugins, built because I run more agent sessions than is sensible and got
 tired of cleaning up after them. Take what you like. Each one works on its own, and a few of them
 know about each other.
